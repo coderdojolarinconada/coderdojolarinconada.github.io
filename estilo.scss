@@ -25,7 +25,9 @@
   // $imagenInicio: "images/centralR.webp";
   //$imagenInicio: "images/central25B.png";
   $imagenInicio: "images/navidad_central_nueva.jpg";
-
+  $imagenInicioMovil: "images/navidad_central_movil.jpg";
+  $imagenInicioTablet: "images/navidad_central_tablet.jpg";
+  
 
 // Syntax highlighting @import is at the bottom of this file
 
@@ -412,6 +414,16 @@ nav {
   object-fit: cover;
   background-position: center;
   height: 550px;
+
+  @include tablet{
+    background-image: linear-gradient(rgba(28, 27, 27, 0.5), rgba(28,27,27,0.35)) ,url($imagenInicioTablet);
+  }
+
+  @include mobile {
+    background-image: linear-gradient(rgba(28, 27, 27, 0.5), rgba(28,27,27,0.35)) ,url($imagenInicioMovil);
+  }
+
+
 }
 
 .frase{
@@ -427,6 +439,7 @@ nav {
 
   @include mobile {
     left: 0;
+    //display: none;
   }
 }
 
